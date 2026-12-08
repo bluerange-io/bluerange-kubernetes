@@ -21,8 +21,6 @@ jobs:
 
       - name: Install Helm
         uses: azure/setup-helm@v5
-        with:
-          version: v5.1.0
 
       - name: Add repositories
         run: |
