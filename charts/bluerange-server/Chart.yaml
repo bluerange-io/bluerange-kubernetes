@@ -9,10 +9,10 @@ maintainers:
 
 type: application
 
-version: 1.5.0
+version: 1.5.1
 
 # renovate: image=bluerange/bluerange
-appVersion: "26.2.4"
+appVersion: "26.2.5"
 
 dependencies:
   - name: mariadb
