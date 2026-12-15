@@ -102,6 +102,30 @@ entries:
     version: 1.0.0
   bluerange-server:
   - apiVersion: v2
+    appVersion: 26.2.5
+    created: "2026-12-15T08:40:43.41139599Z"
+    dependencies:
+    - condition: mariadb.enabled
+      name: mariadb
+      repository: oci://registry-1.docker.io/cloudpirates
+      version: 0.16.0
+    - condition: mongodb.enabled
+      name: mongodb
+      repository: oci://registry-1.docker.io/cloudpirates
+      version: 0.17.1
+    description: Install BlueRange Server in your Kubernetes cluster
+    digest: 06ce0c17e7fbd512f76a226d17d5d5164e3a5b20741259c3bbdc592d11c11c9a
+    maintainers:
+    - email: niels.heidbrink@external.mway.io
+      name: niels-hb
+    - email: 29057942+taschenuhr@users.noreply.github.com
+      name: taschenuhr
+    name: bluerange-server
+    type: application
+    urls:
+    - https://github.com/bluerange-io/bluerange-kubernetes/releases/download/bluerange-server-1.5.1/bluerange-server-1.5.1.tgz
+    version: 1.5.1
+  - apiVersion: v2
     appVersion: 26.2.4
     created: "2026-12-10T09:00:33.682754298Z"
     dependencies:
@@ -499,4 +523,4 @@ entries:
     urls:
     - https://github.com/bluerange-io/bluerange-kubernetes/releases/download/bluerange-server-1.0.0/bluerange-server-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-10T09:00:33.683000279Z"
+generated: "2026-12-15T08:40:43.411495086Z"
