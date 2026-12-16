@@ -9,7 +9,7 @@ maintainers:
 
 type: application
 
-version: 1.5.1
+version: 1.6.0
 
 # renovate: image=bluerange/bluerange
 appVersion: "26.2.5"
@@ -17,7 +17,7 @@ appVersion: "26.2.5"
 dependencies:
   - name: mariadb
     repository: oci://registry-1.docker.io/cloudpirates
-    version: 0.16.0
+    version: 0.18.1
     condition: mariadb.enabled
   - name: mongodb
     repository: oci://registry-1.docker.io/cloudpirates
